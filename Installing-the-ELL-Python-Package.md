@@ -9,16 +9,15 @@ But once built, how do you "install" it into your Python environment?  Well ther
 Installation options:
 
 1. traditional Python package installation can by done from the above folder using the following:
-```
-python setup.py install
-```
-This will copy the ELL package to your site-packages folder in your Python environment.
+   ```
+   python setup.py install
+   ```
+   This will copy the ELL package to your site-packages folder in your Python environment.
 
 2. running `conda develop .` in the `~/build/interfaces/python/package/ell` folder will tell Anaconda to install this path into your Anaconda environment.  This is a handy way to install ELL in a way that you can also rebuild it and automatically get the new bits included in your conda environment.  This is usually what the ELL developers do.
 
 3. But if you have multiple versions of ELL on your machine this can become a problem unless you also have multiple Anaconda environments for each version.  So most of the ELL python scripts also look for an environment variable that points to the location of the ELL git repo.  So you can do something like this:
-```
-set ELL_ROOT=d:\git\ell\ell
-```
-
-If this folder contains a "build" folder then all our python scripts will be able to find the ELL python package that way without you doing any extra installation steps.
+   ```
+   set ELL_ROOT=d:\git\ell\ell
+   ```
+   If this folder contains a "build" folder then all our python scripts will be able to find the ELL python package that way without you doing any extra installation steps.
