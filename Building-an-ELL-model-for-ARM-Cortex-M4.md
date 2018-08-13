@@ -25,6 +25,6 @@ Lastly, you can generate assembler code from this using the `llc` bitcode compil
 llc classifier.opt.bc -o classifier.S -O3 -filetype=asm -mtriple=armv6m-gnueabi -mcpu=cortex-m4 -relocation-model=pic -float-abi=soft -mattr=+vfp4,+d16
 ```
 
-The file name extension of capital S `.S` is an extension that the arduino build system will recognize as assembler code and it will then do the right thing to compile that into your application.
+The file name extension of `capital` S is an extension that the arduino build system will recognize as assembler code and it will then do the right thing to compile that into your application.
 
 
