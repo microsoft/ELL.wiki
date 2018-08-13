@@ -1,6 +1,6 @@
 The [Azure IOT DevKit from MXCHIP](https://microsoft.github.io/azure-iot-developer-kit/) is a popular board for developing low power IOT solutions.  It contains an ARM Cortex M4 chip from ST Microelectronics. This board has a nice microphone and can run Audio models that perform keyword spotting or wake word detection, where the board is always listening for a small set of known keywords.
 
-Now you can compile an ELL model to run on this chip using ELL `compile` tool with the following command line options:
+When you build the ELL git repo on your PC, you will find a `compile` tool in the build/bin output folder.  You can use this "compiler" to compile your ELL model to run on this chip using the following command line options:
 
 ```
 compile -imap classifier.ell -cfn Predict -cmn model --bitcode -od . --fuseLinearOps True --header --blas false --optimize true --target custom --numBits 32 --cpu cortex-m4 --triple armv6m-gnueabi --features +vfp4,+d16,+soft-float
