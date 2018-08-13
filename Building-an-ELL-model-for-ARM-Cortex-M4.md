@@ -8,7 +8,7 @@ compile -imap classifier.ell -cfn Predict -cmn model --bitcode -od . --fuseLinea
 
 This will generate a C header containing the "model_Predict" function that you can call from your app.  It will also produce LLVM bitcode which can then be optimized and turned into assembler code that you can include in your Arduino Sketch.
 
-To optimize the code LLVM provides a tool called `opt`.  If you are on windows, you can add this location to your PATH environment:
+LLVM provides a tool called `opt` which is a bitcode optimizer.  If you are on windows, you can add this location to your PATH environment:
 ```
 %ELL_ROOT%\external\LLVMNativeWindowsLibs.x64.3.9.1.2\build\native\tools\ 
 ```
@@ -19,7 +19,7 @@ Then you can run the following:
 opt classifier.bc -o classifier.opt.bc -O3
 ``` 
 
-Lastly, you can generate assembler code from this using the `llc`:
+Lastly, you can generate assembler code from this using the `llc` bitcode compiler:
 
 ```
 llc classifier.opt.bc -o classifier.S -O3 -filetype=asm -mtriple=armv6m-gnueabi -mcpu=cortex-m4 -relocation-model=pic -float-abi=soft -mattr=+vfp4,+d16
