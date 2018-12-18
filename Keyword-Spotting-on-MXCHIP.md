@@ -75,7 +75,7 @@ The following code enables the audio recording process:
   // Start to record audio data
   Audio.startRecord(audio_callback);
 ```
-The audio call back does not do the model processing, it only stores the raw audio in the next available ring buffer, also recording if it out of available buffers, in which case a frame is dropped.  You can also see here that the code below is skipping the right channel, turns out on the az3166 sdk this right channel contains no new information anyway, and this gives us twice the amount of time to do the audio processing (64ms instead of 32).  This code is also scaling the input to floating point values (-1 to 1) which is what the ELL featurizer expects.
+The audio call back does not do the model processing, it only stores the raw audio in the next available ring buffer.  It also checks if it is out of available buffers, in which case a frame is dropped.  You can also see that the code below is skipping the right channel; it turns out on the az3166 sdk this right channel contains no new information anyway, and this gives us twice the amount of time to do the audio processing (64 ms instead of 32 ms).  This code is also scaling the input to floating point values (-1 to 1) which is what the ELL featurizer expects.
 ```cpp
 void audio_callback()
 {
