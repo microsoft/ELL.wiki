@@ -1,4 +1,5 @@
-You may have seen the [Keyword Spotting demo on Channel9](https://channel9.msdn.com/Shows/Internet-of-Things-Show/Running-AI-on-IoT-microcontroller-devices-with-ELL) running on the [Azure IOT devkit from MXCHIP](http://www.mxchip.com/az3166).  This page provides the source code for that demo and provides details on how it works.
+You may have seen the [Keyword Spotting demo on Channel9](https://channel9.msdn.com/Shows/Internet-of-Things-Show/Running-AI-on-IoT-microcontroller-devices-with-ELL) running on the [Azure IOT devkit from MXCHIP](http://www.mxchip.com/az3166).  
+This page provides some more details.
 
 ### About IoT DevKit
 
@@ -11,7 +12,7 @@ The [MXChip IoT DevKit](https://aka.ms/iot-devkit) (a.k.a. IoT DevKit) is an all
 
 ### Download sample app
 
-Download the [Sample Keyword Spotter app](./downloads/KeywordSpotter.zip) and launch `vscode project.code-workspace`.  Connect the MXCHIP board to your PC USB and VS Code should find it automatically, set your serial port, and be ready to compile and upload the code.  If it does not then check you haven't missed a step in the Azure IoT Getting Started Guide.  Select from the Command Palette `Azure IoT Device Workbench: Upload Device Code` and you should be in business.  
+Download the [DevKitKeywordSpotter sample app](https://github.com/IoTDevEnvExamples/DevKitKeywordSpotter/blob/master/README.md) and launch `vscode project.code-workspace`.  Connect the MXCHIP board to your PC USB and VS Code should find it automatically, set your serial port, and be ready to compile and upload the code.  If it does not then check you haven't missed a step in the Azure IoT Getting Started Guide.  Select from the Command Palette `Azure IoT Device Workbench: Upload Device Code` and you should be in business.  
 
 The app allows the user to select the microphone gain.  Usually you need to increase the minimum and maximum gain all the way to the maximum values of 7/7.  You can do this by pressing the "A" button 7 times until you see min/max gain set to 7.  Ok, now try speaking some of the 30 keywords and you should see the model predictions on the MXCHIP LCD screen show up in yellow.  The blue prompts are just reminding you of what words you can try, but you do not need to follow those prompts:
 
