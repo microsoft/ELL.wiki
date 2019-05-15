@@ -1,0 +1,3 @@
+Recently I posted a bunch of new Audio Keyword Spotting models that dramatically improved our pareto curve.  The following chart shows by just how much, the old gallery models are marked with orange square and cyan plus, the new models are much faster and more accurate:
+
+These models were found by doing quite a few parameter sweeps on Azure ML with Pytorch on a GPU cluster for quick turnaround.  A batch of 20 new models could be trained this way in just a few minutes.  The hyper-parameters explored included optimizers, learning rate, learning rate schedulers, batch size, hidden size, and number of layers in the model.  
