@@ -47,5 +47,11 @@ When it came time to look at the test accuracy versus the predict time, I also w
 
 ![image](images/HardSigmoid.png)
 
+And of course it is fun to look at all 500 models to see how they stack up against each other, you should get something like this:
 
+![image](images/Combined.png)
+
+Then it is a simple matter of running a convex pareto algorithm over this result to get the new gallery models shown at the beginning of this post.
+
+All up I found Azure ML a pleasure to work with and the quick turn around on experiments was definitely conducive to making rapid progress in the search for the best possible models.
 
