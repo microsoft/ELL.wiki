@@ -1,4 +1,6 @@
-You can use this ELL docker image which has everything already setup: 
+Hey everyone! 
+
+Shawn Callegari added an ell.Dockerfile under tools/docker, so I published an ELL docker image based on this which has everything setup in Ubuntu. 
 
 ```
 docker pull cjlovett/ell
