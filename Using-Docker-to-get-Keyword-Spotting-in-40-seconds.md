@@ -37,7 +37,7 @@ cp /ELL/docs/tutorials/Getting-started-with-audio-keyword-spotting-on-the-Raspbe
 python run_classifier.py --featurizer compiled_featurizer/mfcc --classifier compiled_classifier/model --categories categories.txt --auto_scale --wav_files wavs
 ```
 
-and you should see the following output:
+You can paste that whole blob into your terminal window and soon you should see the following output:
 
 ```
 ...
