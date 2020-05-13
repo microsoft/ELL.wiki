@@ -12,7 +12,7 @@ Then run the following:
 docker run -it cjlovett/ell
 ```
 
-Now inside the docker container active the Python 3.6 conda environment and run the following to compile and test a [keyword spotting model](https://github.com/microsoft/ELL-models/tree/master/models/speech_commands_v0.01/BluePaloVerde):
+Now inside the docker container activate the Python 3.6 conda environment and run the following to compile and test a [keyword spotting model](https://github.com/microsoft/ELL-models/tree/master/models/speech_commands_v0.01/BluePaloVerde):
 
 ```shell
 conda activate py36
